@@ -25,7 +25,7 @@ Install PyTorch and PyTorch Geometric with versions compatible with your CUDA en
 Run all commands below from the project root.
 ## 2. Data and resource preparation
 
-Selected datasets and trained model resources associated with this work are archived on Zenodo: https://doi.org/10.5281/zenodo.25291542. The record will be made publicly available upon acceptance of the manuscript.
+Selected datasets and trained model resources associated with this work are archived on Zenodo: https://doi.org/10.5281/zenodo.25291542. The record will be made publicly available upon acceptance of the manuscript. A private access link is available to editors and reviewers upon request.
 
 Download and extract the resources into the project root, preserving the original relative directory structure.
 
