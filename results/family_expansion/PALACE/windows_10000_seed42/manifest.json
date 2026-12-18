@@ -1,0 +1,18 @@
+{
+  "status": "prepared",
+  "input_fasta": "/home/xiaozhen/PhaTCL-Inference/data/casestudy/PALACE/windows_10000_seed42/sequences.fasta",
+  "input_sha256": "965c11d66f0a5d2165a9fd4c9a2d1235c9fced511f19e129444dcb1236e33269",
+  "n_contigs": 17520,
+  "n_orfs": 248069,
+  "n_hits": 1765689,
+  "n_clusters": 36724,
+  "nnz": 48204,
+  "reference_vocab_sha256": "cea59cba5384b6f9c91d8dc1ac9e549dd404a59f2e522f4f8c52878c832a9976",
+  "reference_map_sha256": "7f29f56dbd491e69dcb1289ea835c846552cd0edc5cff8c8c05c99cb2dd8bd89",
+  "mmseqs_parameters": {
+    "min_seq_id": 0.2,
+    "coverage": 0.5,
+    "cov_mode": 0
+  },
+  "run_name": "windows_10000_seed42"
+}
