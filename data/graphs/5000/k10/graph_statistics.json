@@ -1,0 +1,12 @@
+{
+    "n_nodes": 11135,
+    "n_features": 21532,
+    "k": 10,
+    "n_edges": 109455,
+    "zero_feature_nodes": 22,
+    "zero_neighbor_nodes": 52,
+    "mean_neighbors": 9.829815895823979,
+    "min_neighbors": 0,
+    "max_neighbors": 10,
+    "mean_edge_similarity": 0.7110397219657898
+}

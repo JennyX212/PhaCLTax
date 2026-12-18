@@ -1,0 +1,7 @@
+{
+    "n_test": 2785,
+    "zero_feature_test_nodes": 64,
+    "zero_neighbor_test_nodes": 115,
+    "mean_test_neighbors": 8.86786355475763,
+    "reference_indexing": "0-based index into final_train/contig_ids.npy; -1 is padding"
+}
