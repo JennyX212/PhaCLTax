@@ -25,7 +25,11 @@ Install PyTorch and PyTorch Geometric with versions compatible with your CUDA en
 Run all commands below from the project root.
 ## 2. Data and resource preparation
 
-Place the supplied data and model resources under the original relative paths.
+Selected datasets and trained model resources associated with this work are archived on Zenodo: https://doi.org/10.5281/zenodo.25291542. The record will be made publicly available upon acceptance of the manuscript.
+
+Download and extract the resources into the project root, preserving the original relative directory structure.
+
+Some scripts and metadata files retain paths from the original development environment, ```/home/XXX/PhaTCL-Inference```. Update these paths to match your local project location before running the corresponding workflows.
 
 Precomputed functional features and reference graphs are provided for the supported reproduction workflows. Therefore, ORF prediction, protein mapping, and reference graph construction do not need to be repeated.
 
@@ -199,6 +203,10 @@ data/family_expansion/reference/clusters/reference_protein_to_cluster_index.tsv
 The search database is unnecessary for the supplied PALACE predictions because their functional profiles have already been computed.
 
 Use the vocabulary, cluster mapping, reference features, graph, and checkpoint from the same model bundle. Do not rebuild the vocabulary from query sequences. Extending the target family set requires rebuilding the relevant reference resources and training a corresponding model.
+
+#### Custom reference datasets
+
+The framework can be adapted to alternative reference genome collections. Changing the reference collection requires rebuilding the protein-cluster vocabulary, protein-to-cluster mapping, functional features, and reference graph, followed by training a corresponding model. For prediction with an existing checkpoint, use its matching reference resources.
 
 ## 6. Other evaluations
 The manuscript additionally reports genus-disjoint generalization, unknown-family recognition, and representation analyses. Their experimental settings are described in the manuscript.
