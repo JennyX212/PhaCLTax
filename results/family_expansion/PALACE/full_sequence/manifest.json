@@ -1,0 +1,18 @@
+{
+  "status": "prepared",
+  "input_fasta": "/home/xiaozhen/PhaTCL-Inference/data/casestudy/PALACE/Caudoviricetes_phage3504.fa",
+  "input_sha256": "3eb0f280b60bd7329455e1173be0a3232f566d1abd6de041564e88e388b66226",
+  "n_contigs": 3504,
+  "n_orfs": 340010,
+  "n_hits": 2794279,
+  "n_clusters": 36724,
+  "nnz": 73335,
+  "reference_vocab_sha256": "cea59cba5384b6f9c91d8dc1ac9e549dd404a59f2e522f4f8c52878c832a9976",
+  "reference_map_sha256": "7f29f56dbd491e69dcb1289ea835c846552cd0edc5cff8c8c05c99cb2dd8bd89",
+  "mmseqs_parameters": {
+    "min_seq_id": 0.2,
+    "coverage": 0.5,
+    "cov_mode": 0
+  },
+  "run_name": "full_sequence"
+}
